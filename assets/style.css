@@ -1,0 +1,15 @@
+:root{--hijau:#0f5c4d;--kuning:#ffc83d;--kertas:#f6f7f2;--tinta:#17211e}
+body{background:var(--kertas);color:var(--tinta);font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.topbar{background:var(--hijau);color:#fff}
+.topbar .logo{background:var(--kuning);color:var(--tinta);font-weight:800;border-radius:.5rem;padding:.1rem .6rem}
+.produk{background:#fff;border:2px solid #e3e6dc;border-radius:.75rem;padding:1rem;height:100%}
+.produk:hover{border-color:var(--hijau)}
+.produk .ikon{font-size:3rem;line-height:1;background:#eef3e6;border-radius:.6rem;display:grid;place-items:center;height:5.5rem}
+.harga{font-weight:800;color:var(--hijau)}
+.btn-hijau{background:var(--hijau);color:#fff;border:0}
+.btn-hijau:hover{background:#0a4437;color:#fff}
+.panel{background:#fff;border:2px solid var(--hijau);border-radius:.75rem}
+.panel .head{background:var(--kuning);font-weight:800;border-radius:.6rem .6rem 0 0}
+.total{font-size:1.6rem;font-weight:800}
+.struk{max-width:380px;background:#fff;font-family:'Courier New',monospace}
+@media print{.no-print{display:none!important}body{background:#fff}.struk{box-shadow:none!important;border:0!important}}
